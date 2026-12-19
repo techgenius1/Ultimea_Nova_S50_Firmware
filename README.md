@@ -1,4 +1,4 @@
-# Ultimea Nova S50 (`ULTIMEA U2120`) — Custom Firmware `v15.6` (`U156`)
+# Ultimea Nova S50 (`ULTIMEA U2120`) — Custom Firmware `v156`
 
 Custom combined firmware for the **Ultimea Nova S50 (`ULTIMEA U2120`)** soundbar built cleanly on top of **stock `v149`** (`MCU` + `BT v23` + `HDMI v25`).
 
